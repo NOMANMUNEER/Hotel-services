@@ -1,0 +1,105 @@
+/* Styles for the Gallery Timeline Section */
+.gallery-timeline {
+  background-color: #f8f9fa; /* A light background color for the section */
+}
+
+/* The main container that holds the timeline elements */
+.timeline-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* The central vertical line of the timeline */
+.timeline-container::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  background-color: #007bff; /* Primary blue color */
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px; /* Center the 6px line */
+  z-index: 1;
+}
+
+/* Each item block in the timeline */
+.timeline-item {
+  padding: 10px 40px;
+  position: relative;
+  background-color: inherit;
+  width: 50%;
+}
+
+/* The dot on the timeline for each item */
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  right: -12.5px; /* Position it on the central line */
+  background-color: white;
+  border: 4px solid #007bff; /* Same color as the line */
+  top: 25px;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+/* Position items to the left */
+.timeline-item.left {
+  left: 0;
+}
+
+/* Position items to the right */
+.timeline-item.right {
+  left: 50%;
+}
+
+/* Adjust dot position for right-sided items */
+.timeline-item.right::after {
+  left: -12.5px;
+}
+
+/* The content box for each item */
+.timeline-item .content {
+  padding: 20px;
+  background-color: white;
+  position: relative;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Image styling within the content box */
+.timeline-item .content img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* Responsive styles for screens smaller than 768px (tablets/mobiles) */
+@media screen and (max-width: 768px) {
+  /* Move the central line to the left */
+  .timeline-container::after {
+    left: 31px;
+  }
+
+  /* Make all items full-width and align them to the right of the line */
+  .timeline-item {
+    width: 100%;
+    padding-left: 70px;
+    padding-right: 25px;
+  }
+
+  /* Reposition all items to the left side */
+  .timeline-item.left,
+  .timeline-item.right {
+    left: 0;
+  }
+  
+  /* Move all dots to the left to sit on the line */
+  .timeline-item.left::after,
+  .timeline-item.right::after {
+    left: 18px;
+  }
+}

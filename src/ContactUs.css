@@ -1,0 +1,95 @@
+.contact-section-modern {
+  position: relative;
+  padding: 80px 0;
+  background: linear-gradient(rgba(59, 133, 207, 0.8), rgba(44, 62, 80, 0.8)), url('/contact.png') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed; /* Creates a nice parallax effect */
+}
+
+.contact-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Ensures the two columns stay within the rounded corners */
+}
+
+/* --- Left Column: Contact Info --- */
+.contact-info-modern {
+  background-color: #007bff; /* Primary blue */
+  color: #ffffff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-info-modern h3 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.contact-info-modern p {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.7;
+}
+
+.contact-detail-modern {
+  display: flex;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.contact-icon-modern {
+  font-size: 1.2rem;
+  margin-right: 15px;
+}
+
+/* --- Right Column: Form --- */
+.contact-form-modern {
+  padding: 40px;
+}
+
+.form-input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.form-input-group .form-control {
+  border: none;
+  border-bottom: 2px solid #ced4da;
+  border-radius: 0;
+  padding-left: 35px; /* Space for the icon */
+  transition: border-color 0.3s ease;
+}
+
+.form-input-group .form-control:focus {
+  box-shadow: none;
+  border-color: #007bff;
+}
+
+.form-input-group .input-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #adb5bd;
+  transition: color 0.3s ease;
+}
+
+.form-input-group .form-control:focus ~ .input-icon {
+  color: #007bff;
+}
+
+.contact-form-modern .btn-primary {
+  background-color: #007bff;
+  border: none;
+  border-radius: 50px; /* Pill-shaped button */
+  padding: 12px 30px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.contact-form-modern .btn-primary:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
